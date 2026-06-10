@@ -37,17 +37,17 @@ function SectionReveal({ children, className = '' }: { children: React.ReactNode
 /* ─── 1. HERO ────────────────────────────────────────────────────── */
 function HeroSection() {
   const stats = [
-    { value: 100, suffix: 'M+', label: 'Views Delivered' },
-    { value: 50, suffix: 'K+', label: 'Customers' },
-    { value: 99.9, suffix: '%', label: 'Delivery Rate', isFloat: true },
+    { value: 500, suffix: '+', label: 'Campaigns Executed' },
+    { value: 200, suffix: '+', label: 'Clients Served' },
+    { value: 98, suffix: '%', label: 'Client Retention', isFloat: false },
   ]
 
   return (
     <section className="relative min-h-screen flex flex-col items-center justify-center overflow-hidden pt-20">
       {/* Background glow */}
       <div className="absolute inset-0 pointer-events-none">
-        <div className="absolute top-0 left-1/2 -translate-x-1/2 w-[900px] h-[600px] bg-emerald-500/[0.07] rounded-full blur-[120px]" />
-        <div className="absolute bottom-0 left-1/4 w-[400px] h-[400px] bg-emerald-500/[0.04] rounded-full blur-[100px]" />
+        <div className="absolute top-0 left-1/2 -translate-x-1/2 w-[900px] h-[600px] bg-blue-500/[0.07] rounded-full blur-[120px]" />
+        <div className="absolute bottom-0 left-1/4 w-[400px] h-[400px] bg-blue-500/[0.04] rounded-full blur-[100px]" />
         {/* Grid pattern */}
         <div
           className="absolute inset-0 opacity-[0.025]"
@@ -67,7 +67,7 @@ function HeroSection() {
           className="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-emerald-500/10 border border-emerald-500/20 text-emerald-400 text-xs font-medium mb-8"
         >
           <span className="w-1.5 h-1.5 bg-emerald-400 rounded-full animate-pulse" />
-          The Growth Infrastructure Behind BuyRealViews
+          Full-Service PR & Communications Agency
         </motion.div>
 
         {/* Headline */}
@@ -89,7 +89,7 @@ function HeroSection() {
           transition={{ delay: 0.35, duration: 0.6 }}
           className="max-w-2xl mx-auto text-lg md:text-xl text-zinc-400 leading-relaxed mb-10"
         >
-          We help creators, brands, and businesses increase visibility, engagement, and social proof across the world's largest platforms.
+          We help brands, executives, and businesses build credibility, earn media coverage, and communicate with clarity at every stage of growth.
         </motion.p>
 
         {/* CTAs */}
@@ -122,14 +122,10 @@ function HeroSection() {
           transition={{ delay: 0.6, duration: 0.6 }}
           className="grid grid-cols-3 max-w-xl mx-auto gap-px bg-white/[0.06] rounded-2xl overflow-hidden border border-white/[0.06]"
         >
-          {stats.map(({ value, suffix, label, isFloat }) => (
+          {stats.map(({ value, suffix, label }) => (
             <div key={label} className="flex flex-col items-center py-5 px-4 bg-[#0A0A0A]/60 backdrop-blur-sm">
               <span className="text-2xl md:text-3xl font-bold text-white tabular-nums">
-                {isFloat ? (
-                  <span>99.9{suffix}</span>
-                ) : (
-                  <AnimatedCounter target={value} suffix={suffix} duration={2000} />
-                )}
+                <AnimatedCounter target={value} suffix={suffix} duration={2000} />
               </span>
               <span className="text-xs text-zinc-500 mt-1">{label}</span>
             </div>
@@ -160,24 +156,28 @@ function WhatWeDoSection() {
   const cards = [
     {
       icon: <TrendingUp className="w-5 h-5" />,
-      title: 'Social Growth',
-      description: 'Views, likes, followers, watch time, and engagement solutions that move the needle.',
+      title: 'Media Relations',
+      description: 'We earn your brand coverage in the publications, broadcasts, and podcasts that your audience trusts.',
     },
     {
       icon: <Eye className="w-5 h-5" />,
-      title: 'Brand Visibility',
-      description: 'Increase reach and credibility across major social platforms where your audience lives.',
+      title: 'Reputation Management',
+      description: 'Shape how the world sees your brand — proactively building a narrative that holds up under scrutiny.',
     },
     {
       icon: <BarChart3 className="w-5 h-5" />,
-      title: 'Growth Infrastructure',
-      description: 'Scalable systems designed to support consistent, long-term digital growth at scale.',
+      title: 'Strategic Communications',
+      description: 'Coherent messaging across every channel — from press releases to executive speeches to social copy.',
     },
   ]
 
   return (
-    <section id="what-we-do" className="py-24 md:py-32">
-      <div className="max-w-7xl mx-auto px-6 lg:px-8">
+    <section id="what-we-do" className="py-24 md:py-32 relative">
+      <div className="absolute inset-0 pointer-events-none overflow-hidden">
+        <div className="absolute -left-40 top-1/2 -translate-y-1/2 w-[500px] h-[500px] bg-blue-500/[0.05] rounded-full blur-[130px]" />
+        <div className="absolute right-0 top-0 w-[300px] h-[300px] bg-blue-500/[0.03] rounded-full blur-[100px]" />
+      </div>
+      <div className="relative max-w-7xl mx-auto px-6 lg:px-8">
         <SectionReveal className="text-center mb-16">
           <motion.p variants={fadeUp} className="text-emerald-400 text-sm font-semibold tracking-widest uppercase mb-4">What We Do</motion.p>
           <motion.h2 variants={fadeUp} className="text-4xl md:text-5xl font-bold text-white tracking-tight">
@@ -219,7 +219,7 @@ function WhatWeDoSection() {
 //   return (
 //     <section id="ecosystem" className="py-24 md:py-32 relative">
 //       <div className="absolute inset-0 pointer-events-none">
-//         <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[600px] h-[400px] bg-emerald-500/[0.04] rounded-full blur-[100px]" />
+//         <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[600px] h-[400px] bg-blue-500/[0.04] rounded-full blur-[100px]" />
 //       </div>
 
 //       <div className="relative max-w-7xl mx-auto px-6 lg:px-8">
@@ -269,7 +269,7 @@ function ServicesSection() {
   return (
     <section id="services" className="py-24 md:py-32 relative">
       <div className="absolute inset-0 pointer-events-none">
-        <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[700px] h-[500px] bg-emerald-500/[0.04] rounded-full blur-[120px]" />
+        <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[700px] h-[500px] bg-blue-500/[0.04] rounded-full blur-[120px]" />
       </div>
       <div className="relative max-w-7xl mx-auto px-6 lg:px-8">
         <SectionReveal className="text-center">
@@ -321,14 +321,19 @@ function HowWeWorkSection() {
     {
       icon: <Rocket className="w-6 h-6" />,
       step: '03',
-      title: 'Accelerate',
-      description: 'Delivery begins. Real engagement, real visibility, real results — delivered at scale.',
+      title: 'Execute',
+      description: 'We launch. Press coverage, stakeholder engagement, and brand moments — built to last.',
     },
   ]
 
   return (
-    <section className="py-24 md:py-32">
-      <div className="max-w-7xl mx-auto px-6 lg:px-8">
+    <section className="py-24 md:py-32 relative">
+      <div className="absolute inset-0 pointer-events-none overflow-hidden">
+        <div className="absolute inset-x-0 top-0 h-px bg-gradient-to-r from-transparent via-white/[0.07] to-transparent" />
+        <div className="absolute inset-x-0 bottom-0 h-px bg-gradient-to-r from-transparent via-white/[0.07] to-transparent" />
+        <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[800px] h-[400px] bg-blue-500/[0.04] rounded-full blur-[150px]" />
+      </div>
+      <div className="relative max-w-7xl mx-auto px-6 lg:px-8">
         <SectionReveal className="text-center mb-16">
           <motion.p variants={fadeUp} className="text-emerald-400 text-sm font-semibold tracking-widest uppercase mb-4">How We Work</motion.p>
           <motion.h2 variants={fadeUp} className="text-4xl md:text-5xl font-bold text-white tracking-tight">
@@ -351,7 +356,7 @@ function HowWeWorkSection() {
                 <p className="text-zinc-500 text-sm leading-relaxed">{step.description}</p>
               </div>
               {i < steps.length - 1 && (
-                <div className="hidden md:block absolute right-0 top-1/2 -translate-y-1/2 translate-x-[13px] z-20 w-6 h-6 rounded-full bg-[#0A0A0A] border border-white/[0.08] flex items-center justify-center">
+                <div className="hidden md:flex absolute right-0 top-1/2 -translate-y-1/2 translate-x-[13px] z-20 w-6 h-6 rounded-full bg-[#0A0A0A] border border-white/[0.08] items-center justify-center">
                   <ArrowRight className="w-3 h-3 text-zinc-600" />
                 </div>
               )}
@@ -366,17 +371,21 @@ function HowWeWorkSection() {
 /* ─── 5. WHY GLOW APEX ───────────────────────────────────────────── */
 function WhySection() {
   const features = [
-    { icon: <Rocket className="w-5 h-5" />, title: 'Fast Delivery', desc: 'Orders start processing immediately after confirmation.' },
-    { icon: <BarChart3 className="w-5 h-5" />, title: 'Real-Time Tracking', desc: 'Monitor your order status and growth metrics live.' },
-    { icon: <Globe className="w-5 h-5" />, title: 'Global Reach', desc: 'Serving creators and businesses in 150+ countries.' },
-    { icon: <Shield className="w-5 h-5" />, title: 'Secure Payments', desc: 'Multiple payment gateways with enterprise-grade security.' },
-    { icon: <Clock className="w-5 h-5" />, title: '24/7 Support', desc: 'Our team is available around the clock to help you grow.' },
-    { icon: <CheckCircle className="w-5 h-5" />, title: 'Proven Results', desc: 'Over 1 million orders delivered with measurable outcomes.' },
+    { icon: <Rocket className="w-5 h-5" />, title: 'Strategic Approach', desc: 'Every campaign is built on research, positioning, and a clear narrative.' },
+    { icon: <BarChart3 className="w-5 h-5" />, title: 'Measurable Impact', desc: 'We track coverage, sentiment, and reach so you always see the ROI.' },
+    { icon: <Globe className="w-5 h-5" />, title: 'Global Reach', desc: 'PR and communications experience across markets in 50+ countries.' },
+    { icon: <Shield className="w-5 h-5" />, title: 'Reputation First', desc: 'Everything we do is designed to protect and strengthen your brand.' },
+    { icon: <Clock className="w-5 h-5" />, title: '24/7 Support', desc: 'Our team is available around the clock — especially when it matters.' },
+    { icon: <CheckCircle className="w-5 h-5" />, title: 'Proven Results', desc: 'Campaigns that have earned coverage in top-tier media worldwide.' },
   ]
 
   return (
-    <section className="py-24 md:py-32">
-      <div className="max-w-7xl mx-auto px-6 lg:px-8">
+    <section className="py-24 md:py-32 relative">
+      <div className="absolute inset-0 pointer-events-none overflow-hidden">
+        <div className="absolute -right-40 top-1/2 -translate-y-1/2 w-[500px] h-[500px] bg-blue-500/[0.05] rounded-full blur-[130px]" />
+        <div className="absolute left-0 bottom-0 w-[300px] h-[300px] bg-blue-500/[0.03] rounded-full blur-[100px]" />
+      </div>
+      <div className="relative max-w-7xl mx-auto px-6 lg:px-8">
         <SectionReveal className="text-center mb-16">
           <motion.p variants={fadeUp} className="text-emerald-400 text-sm font-semibold tracking-widest uppercase mb-4">Why Glow Apex</motion.p>
           <motion.h2 variants={fadeUp} className="text-4xl md:text-5xl font-bold text-white tracking-tight">
@@ -409,9 +418,9 @@ function WhySection() {
 /* ─── 6. TRUST SECTION ───────────────────────────────────────────── */
 function TrustSection() {
   const metrics = [
-    { value: 100, suffix: 'M+', label: 'Views Delivered' },
-    { value: 1, suffix: 'M+', label: 'Orders Processed' },
-    { value: 150, suffix: '+', label: 'Countries Served' },
+    { value: 10, suffix: 'K+', label: 'Media Placements' },
+    { value: 500, suffix: '+', label: 'Campaigns Delivered' },
+    { value: 50, suffix: '+', label: 'Countries Served' },
   ]
 
   return (
@@ -420,7 +429,7 @@ function TrustSection() {
       <div className="relative max-w-7xl mx-auto px-6 lg:px-8">
         <SectionReveal className="text-center mb-16">
           <motion.h2 variants={fadeUp} className="text-3xl md:text-4xl font-bold text-white tracking-tight">
-            Trusted By Creators, Agencies &amp;<br />Businesses Worldwide
+            Trusted By Brands, Executives &amp;<br />Agencies Worldwide
           </motion.h2>
         </SectionReveal>
 
@@ -461,10 +470,10 @@ function AboutSnippetSection() {
         <SectionReveal>
           <motion.p variants={fadeUp} className="text-emerald-400 text-sm font-semibold tracking-widest uppercase mb-6">About Glow Apex</motion.p>
           <motion.h2 variants={fadeUp} className="text-4xl md:text-5xl lg:text-6xl font-bold text-white tracking-tight leading-tight mb-8">
-            We Build Digital<br />Momentum.
+            We Build Brands<br />That Get Noticed.
           </motion.h2>
           <motion.p variants={fadeUp} className="text-zinc-400 text-lg md:text-xl leading-relaxed mb-10 max-w-2xl mx-auto">
-            Glow Apex exists to help creators, entrepreneurs, and brands grow faster through proven visibility and engagement solutions. Our ecosystem powers growth across today's most influential platforms.
+            Glow Apex is a full-service PR and communications agency. We craft compelling narratives, build media relationships, and protect the reputations of the brands we partner with.
           </motion.p>
           <motion.div variants={fadeUp}>
             <Link
@@ -493,14 +502,14 @@ function CtaSection() {
           >
             {/* BG glow */}
             <div className="absolute inset-0 pointer-events-none">
-              <div className="absolute top-0 left-1/2 -translate-x-1/2 w-[500px] h-[300px] bg-emerald-500/[0.08] rounded-full blur-[80px]" />
+              <div className="absolute top-0 left-1/2 -translate-x-1/2 w-[500px] h-[300px] bg-blue-500/[0.08] rounded-full blur-[80px]" />
             </div>
             <div className="relative z-10">
               <h2 className="text-4xl md:text-6xl font-extrabold text-white tracking-tight mb-5">
                 Ready To Grow?
               </h2>
               <p className="text-zinc-400 text-lg mb-10 max-w-lg mx-auto">
-                Join thousands of creators and businesses that trust Glow Apex to power their growth.
+                Join leading brands and executives that trust Glow Apex to shape their story and protect their reputation.
               </p>
               <div className="flex flex-col sm:flex-row items-center justify-center gap-3">
                 <Link

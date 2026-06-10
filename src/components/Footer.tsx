@@ -100,7 +100,7 @@ export default function Footer() {
                 hello@glowapex.com
               </a>
               <a
-                href="https://buyrealviews.com"
+                href="https://glowapex.com"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="flex items-center gap-2.5 text-sm text-zinc-500 hover:text-emerald-400 transition-colors w-fit"

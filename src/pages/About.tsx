@@ -1,7 +1,7 @@
 import { useRef } from 'react'
 import { motion, useInView, type Variants } from 'framer-motion'
 import { Link } from 'react-router-dom'
-import { Target, Lightbulb, Eye, Shield, ArrowRight, ExternalLink } from 'lucide-react'
+import { Target, Lightbulb, Eye, Shield, ArrowRight } from 'lucide-react'
 import AnimatedCounter from '../components/AnimatedCounter'
 
 const fadeUp: Variants = {
@@ -28,7 +28,7 @@ function AboutHero() {
   return (
     <section className="relative min-h-[60vh] flex items-end pb-20 pt-36 overflow-hidden">
       <div className="absolute inset-0 pointer-events-none">
-        <div className="absolute top-0 right-1/4 w-[600px] h-[500px] bg-emerald-500/[0.06] rounded-full blur-[120px]" />
+        <div className="absolute top-0 right-1/4 w-[600px] h-[500px] bg-blue-500/[0.06] rounded-full blur-[120px]" />
         <div
           className="absolute inset-0 opacity-[0.022]"
           style={{
@@ -53,8 +53,8 @@ function AboutHero() {
           transition={{ delay: 0.2, duration: 0.7, ease: "easeOut" }}
           className="text-5xl sm:text-6xl md:text-7xl font-extrabold text-white tracking-tight leading-none mb-6"
         >
-          We Build Growth<br />
-          <span className="gradient-text">That Lasts.</span>
+          We Shape Narratives<br />
+          <span className="gradient-text">That Matter.</span>
         </motion.h1>
         <motion.p
           initial={{ opacity: 0, y: 18 }}
@@ -62,7 +62,7 @@ function AboutHero() {
           transition={{ delay: 0.35, duration: 0.6 }}
           className="max-w-2xl text-lg md:text-xl text-zinc-400 leading-relaxed"
         >
-          Glow Apex helps creators, brands, and businesses scale their digital presence through proven growth systems, engagement strategies, and visibility solutions.
+          Glow Apex is a full-service PR and communications agency helping brands build credibility, protect their reputation, and earn coverage that drives real business growth.
         </motion.p>
       </div>
     </section>
@@ -72,15 +72,18 @@ function AboutHero() {
 /* ─── BY THE NUMBERS ─────────────────────────────────────────────── */
 function NumbersSection() {
   const stats = [
-    { value: 100, suffix: 'M+', label: 'Views Delivered' },
-    { value: 50, suffix: 'K+', label: 'Customers Served' },
-    { value: 1, suffix: 'M+', label: 'Orders Processed' },
-    { value: 150, suffix: '+', label: 'Countries Reached' },
+    { value: 500, suffix: '+', label: 'Campaigns Delivered' },
+    { value: 200, suffix: '+', label: 'Clients Served' },
+    { value: 10, suffix: 'K+', label: 'Media Placements' },
+    { value: 50, suffix: '+', label: 'Countries Reached' },
   ]
 
   return (
-    <section className="py-20 md:py-28 border-y border-white/[0.05]">
-      <div className="max-w-7xl mx-auto px-6 lg:px-8">
+    <section className="py-20 md:py-28 border-y border-white/[0.05] relative">
+      <div className="absolute inset-0 pointer-events-none overflow-hidden">
+        <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[700px] h-[300px] bg-blue-500/[0.04] rounded-full blur-[120px]" />
+      </div>
+      <div className="relative max-w-7xl mx-auto px-6 lg:px-8">
         <SectionReveal className="grid grid-cols-2 md:grid-cols-4 gap-px bg-white/[0.05] rounded-2xl overflow-hidden border border-white/[0.05]">
           {stats.map(({ value, suffix, label }) => (
             <motion.div
@@ -103,16 +106,20 @@ function NumbersSection() {
 /* ─── WHO WE ARE ─────────────────────────────────────────────────── */
 function WhoWeAreSection() {
   return (
-    <section className="py-24 md:py-32">
-      <div className="max-w-7xl mx-auto px-6 lg:px-8">
+    <section className="py-24 md:py-32 relative">
+      <div className="absolute inset-0 pointer-events-none overflow-hidden">
+        <div className="absolute -right-40 top-1/3 w-[500px] h-[500px] bg-blue-500/[0.05] rounded-full blur-[140px]" />
+        <div className="absolute left-0 bottom-0 w-[250px] h-[250px] bg-blue-500/[0.03] rounded-full blur-[100px]" />
+      </div>
+      <div className="relative max-w-7xl mx-auto px-6 lg:px-8">
         <div className="grid md:grid-cols-2 gap-16 lg:gap-24 items-center">
           <SectionReveal>
             <motion.p variants={fadeUp} className="text-emerald-400 text-sm font-semibold tracking-widest uppercase mb-5">Who We Are</motion.p>
             <motion.h2 variants={fadeUp} className="text-4xl md:text-5xl font-bold text-white tracking-tight leading-tight mb-6">
-              We're Obsessed<br />With Growth.
+              We're Passionate<br />About PR.
             </motion.h2>
             <motion.p variants={fadeUp} className="text-zinc-400 text-base md:text-lg leading-relaxed">
-              At Glow Apex, we focus on one thing: helping businesses, creators, and brands get noticed. Through years of experience in digital growth and audience development, we've built systems that deliver measurable visibility and engagement at scale.
+              At Glow Apex, we live and breathe public relations. Through years of experience across media relations, brand strategy, and crisis communications, we've helped businesses of all sizes build the kind of reputation that earns trust, attention, and lasting loyalty.
             </motion.p>
           </SectionReveal>
 
@@ -121,10 +128,10 @@ function WhoWeAreSection() {
             <motion.div variants={fadeUp} className="relative">
               <div className="glass rounded-2xl p-8 space-y-4">
                 {[
-                  { label: 'YouTube', pct: 92 },
-                  { label: 'Instagram', pct: 87 },
-                  { label: 'TikTok', pct: 79 },
-                  { label: 'Spotify', pct: 68 },
+                  { label: 'Media Coverage Rate', pct: 94 },
+                  { label: 'Client Retention', pct: 91 },
+                  { label: 'Campaign Success Rate', pct: 88 },
+                  { label: 'Stakeholder Satisfaction', pct: 96 },
                 ].map(({ label, pct }) => (
                   <div key={label}>
                     <div className="flex justify-between mb-2 text-sm">
@@ -142,7 +149,7 @@ function WhoWeAreSection() {
                     </div>
                   </div>
                 ))}
-                <p className="text-xs text-zinc-600 pt-2">Platform delivery success rates</p>
+                <p className="text-xs text-zinc-600 pt-2">Average metrics across active client engagements</p>
               </div>
             </motion.div>
           </SectionReveal>
@@ -161,10 +168,10 @@ function MissionSection() {
         <SectionReveal>
           <motion.p variants={fadeUp} className="text-emerald-400 text-sm font-semibold tracking-widest uppercase mb-6">Our Mission</motion.p>
           <motion.h2 variants={fadeUp} className="text-4xl md:text-5xl font-bold text-white tracking-tight leading-tight mb-8">
-            Helping Ambitious Brands<br />Grow Faster.
+            Helping Ambitious Brands<br />Own Their Story.
           </motion.h2>
           <motion.p variants={fadeUp} className="text-zinc-400 text-lg md:text-xl leading-relaxed max-w-2xl mx-auto">
-            Our mission is to remove the uncertainty from digital growth by providing reliable, scalable, and transparent solutions that help businesses reach larger audiences and achieve meaningful results.
+            Our mission is to give every brand — regardless of size — access to strategic, honest, and effective PR that builds lasting credibility and moves the conversation in the right direction.
           </motion.p>
         </SectionReveal>
       </div>
@@ -192,14 +199,18 @@ function ValuesSection() {
     },
     {
       icon: <Shield className="w-5 h-5" />,
-      title: 'Reliability',
-      description: 'Trusted infrastructure and consistent delivery you can count on, every time.',
+      title: 'Integrity',
+      description: 'We give honest counsel, even when it\'s not what you want to hear. That\'s what builds trust.',
     },
   ]
 
   return (
-    <section className="py-24 md:py-32">
-      <div className="max-w-7xl mx-auto px-6 lg:px-8">
+    <section className="py-24 md:py-32 relative">
+      <div className="absolute inset-0 pointer-events-none overflow-hidden">
+        <div className="absolute inset-x-0 top-0 h-px bg-gradient-to-r from-transparent via-white/[0.07] to-transparent" />
+        <div className="absolute -left-40 top-1/2 -translate-y-1/2 w-[500px] h-[500px] bg-blue-500/[0.04] rounded-full blur-[140px]" />
+      </div>
+      <div className="relative max-w-7xl mx-auto px-6 lg:px-8">
         <SectionReveal className="text-center mb-14">
           <motion.p variants={fadeUp} className="text-emerald-400 text-sm font-semibold tracking-widest uppercase mb-4">Core Values</motion.p>
           <motion.h2 variants={fadeUp} className="text-4xl md:text-5xl font-bold text-white tracking-tight">
@@ -240,25 +251,23 @@ function AboutCta() {
             className="relative rounded-3xl overflow-hidden border border-white/[0.08] bg-gradient-to-br from-white/[0.04] to-white/[0.01] p-12 md:p-20 text-center"
           >
             <div className="absolute inset-0 pointer-events-none">
-              <div className="absolute top-0 left-1/2 -translate-x-1/2 w-[500px] h-[300px] bg-emerald-500/[0.08] rounded-full blur-[80px]" />
+              <div className="absolute top-0 left-1/2 -translate-x-1/2 w-[500px] h-[300px] bg-blue-500/[0.08] rounded-full blur-[80px]" />
             </div>
             <div className="relative z-10">
               <h2 className="text-4xl md:text-5xl font-extrabold text-white tracking-tight mb-4">
-                Ready To Accelerate<br />Growth?
+                Ready To Work<br />Together?
               </h2>
               <p className="text-zinc-400 text-lg mb-10 max-w-md mx-auto">
-                Start growing today with the infrastructure behind BuyRealViews.
+                Tell us about your brand and goals — we'll build a PR strategy around them.
               </p>
               <div className="flex flex-col sm:flex-row items-center justify-center gap-3">
-                <a
-                  href="https://buyrealviews.com"
-                  target="_blank"
-                  rel="noopener noreferrer"
+                <Link
+                  to="/services"
                   className="inline-flex items-center gap-2 px-7 py-4 bg-emerald-500 hover:bg-emerald-400 text-black font-bold rounded-xl transition-all duration-200 hover:shadow-2xl hover:shadow-emerald-500/30 hover:-translate-y-0.5"
                 >
-                  Visit BuyRealViews
-                  <ExternalLink className="w-4 h-4" />
-                </a>
+                  Explore Services
+                  <ArrowRight className="w-4 h-4" />
+                </Link>
                 <Link
                   to="/contact"
                   className="inline-flex items-center gap-2 px-7 py-4 bg-white/[0.06] hover:bg-white/[0.1] border border-white/[0.09] text-white font-bold rounded-xl transition-all duration-200 hover:-translate-y-0.5"

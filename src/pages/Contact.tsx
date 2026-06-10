@@ -9,7 +9,7 @@ import { Mail, MapPin, Globe, CheckCircle, AlertCircle, Loader2, Send } from 'lu
 const schema = z.object({
   firstName: z.string().min(1, 'First name is required').max(50),
   lastName: z.string().min(1, 'Last name is required').max(50),
-  email: z.string().email('Enter a valid email address'),
+  email: z.string().email({ message: 'Enter a valid email address' }),
   company: z.string().max(80).optional(),
   message: z.string().min(10, 'Message must be at least 10 characters').max(2000),
 })
@@ -63,7 +63,7 @@ function ContactHero() {
   return (
     <section className="relative pt-36 pb-16 overflow-hidden">
       <div className="absolute inset-0 pointer-events-none">
-        <div className="absolute top-0 left-1/3 w-[500px] h-[400px] bg-emerald-500/[0.06] rounded-full blur-[120px]" />
+        <div className="absolute top-0 left-1/3 w-[500px] h-[400px] bg-blue-500/[0.06] rounded-full blur-[120px]" />
         <div
           className="absolute inset-0 opacity-[0.022]"
           style={{
@@ -126,8 +126,12 @@ function ContactBody() {
     'w-full bg-white/[0.04] border border-white/[0.09] rounded-xl px-4 py-3 text-white text-sm placeholder-zinc-600 focus:outline-none focus:border-emerald-500/50 focus:bg-white/[0.06] transition-all'
 
   return (
-    <section className="py-16 md:py-24">
-      <div className="max-w-7xl mx-auto px-6 lg:px-8">
+    <section className="py-16 md:py-24 relative">
+      <div className="absolute inset-0 pointer-events-none overflow-hidden">
+        <div className="absolute top-0 right-0 w-[600px] h-[600px] bg-blue-500/[0.04] rounded-full blur-[160px] translate-x-1/3 -translate-y-1/4" />
+        <div className="absolute bottom-0 -left-20 w-[400px] h-[400px] bg-blue-500/[0.03] rounded-full blur-[120px]" />
+      </div>
+      <div className="relative max-w-7xl mx-auto px-6 lg:px-8">
         <div className="grid lg:grid-cols-[1fr_1.6fr] gap-12 lg:gap-16">
 
           {/* Info card */}

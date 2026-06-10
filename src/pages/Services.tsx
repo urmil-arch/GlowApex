@@ -207,7 +207,7 @@ function ServicesHero() {
   return (
     <section className="relative min-h-[55vh] flex items-end pb-20 pt-36 overflow-hidden">
       <div className="absolute inset-0 pointer-events-none">
-        <div className="absolute top-0 left-1/2 -translate-x-1/2 w-[800px] h-[500px] bg-emerald-500/[0.06] rounded-full blur-[130px]" />
+        <div className="absolute top-0 left-1/2 -translate-x-1/2 w-[800px] h-[500px] bg-blue-500/[0.06] rounded-full blur-[130px]" />
         <div
           className="absolute inset-0 opacity-[0.022]"
           style={{
@@ -331,7 +331,7 @@ function ServicesCta() {
             className="relative rounded-3xl overflow-hidden border border-white/[0.08] bg-gradient-to-br from-white/[0.04] to-white/[0.01] p-12 md:p-20 text-center"
           >
             <div className="absolute inset-0 pointer-events-none">
-              <div className="absolute top-0 left-1/2 -translate-x-1/2 w-[500px] h-[300px] bg-emerald-500/[0.08] rounded-full blur-[80px]" />
+              <div className="absolute top-0 left-1/2 -translate-x-1/2 w-[500px] h-[300px] bg-blue-500/[0.08] rounded-full blur-[80px]" />
             </div>
             <div className="relative z-10">
               <h2 className="text-4xl md:text-5xl font-extrabold text-white tracking-tight mb-4">
