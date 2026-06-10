@@ -3,7 +3,7 @@ import { motion, useInView, type Variants } from 'framer-motion'
 import { useForm } from 'react-hook-form'
 import { zodResolver } from '@hookform/resolvers/zod'
 import { z } from 'zod'
-import { Mail, MapPin, Globe, CheckCircle, AlertCircle, Loader2, ExternalLink, Send } from 'lucide-react'
+import { Mail, MapPin, Globe, CheckCircle, AlertCircle, Loader2, Send } from 'lucide-react'
 
 /* ─── Form schema ──────────────────────────────────────────────── */
 const schema = z.object({
@@ -316,35 +316,6 @@ function ContactBody() {
     </section>
   )
 }
-
-// /* ─── Bottom CTA ───────────────────────────────────────────────── */
-// function ContactBottomCta() {
-//   return (
-//     <section className="py-20 md:py-28 border-t border-white/[0.05]">
-//       <div className="max-w-7xl mx-auto px-6 lg:px-8">
-//         <SectionReveal className="text-center">
-//           <motion.h2 variants={fadeUp} className="text-3xl md:text-4xl font-bold text-white tracking-tight mb-4">
-//             Need Growth Services Right Now?
-//           </motion.h2>
-//           <motion.p variants={fadeUp} className="text-zinc-500 text-base mb-8">
-//             Head to BuyRealViews for instant access to our full service catalogue.
-//           </motion.p>
-//           <motion.div variants={fadeUp}>
-//             <a
-//               href="https://buyrealviews.com"
-//               target="_blank"
-//               rel="noopener noreferrer"
-//               className="inline-flex items-center gap-2 px-7 py-4 bg-emerald-500 hover:bg-emerald-400 text-black font-bold rounded-xl transition-all duration-200 hover:shadow-2xl hover:shadow-emerald-500/30 hover:-translate-y-0.5"
-//             >
-//               Visit BuyRealViews
-//               <ExternalLink className="w-4 h-4" />
-//             </a>
-//           </motion.div>
-//         </SectionReveal>
-//       </div>
-//     </section>
-//   )
-// }
 
 export default function Contact() {
   return (

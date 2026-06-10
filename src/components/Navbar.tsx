@@ -1,7 +1,7 @@
 import { useState, useEffect } from 'react'
 import { Link, useLocation } from 'react-router-dom'
 import { motion, AnimatePresence } from 'framer-motion'
-import { Menu, X, Zap, ExternalLink } from 'lucide-react'
+import { Menu, X, Zap } from 'lucide-react'
 
 const navLinks = [
   { label: 'Home', href: '/' },
@@ -70,19 +70,6 @@ export default function Navbar() {
               })}
             </div>
 
-            {/* Desktop CTA */}
-            {/* <div className="hidden md:flex items-center gap-3">
-              <a
-                href="https://buyrealviews.com"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="inline-flex items-center gap-1.5 px-4 py-2 bg-emerald-500 hover:bg-emerald-400 text-black text-sm font-semibold rounded-lg transition-all duration-200 hover:shadow-lg hover:shadow-emerald-500/20"
-              >
-                BuyRealViews
-                <ExternalLink className="w-3.5 h-3.5" />
-              </a>
-            </div> */}
-
             {/* Mobile hamburger */}
             <button
               onClick={() => setMobileOpen(!mobileOpen)}
@@ -145,16 +132,6 @@ export default function Navbar() {
                   )
                 })}
               </div>
-
-              {/* <a
-                href="https://buyrealviews.com"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="mt-6 flex items-center justify-center gap-2 px-4 py-3 bg-emerald-500 hover:bg-emerald-400 text-black text-sm font-semibold rounded-xl transition-colors"
-              >
-                Visit BuyRealViews
-                <ExternalLink className="w-3.5 h-3.5" />
-              </a> */}
             </motion.div>
           </>
         )}

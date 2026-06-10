@@ -2,33 +2,10 @@ import { useRef } from 'react'
 import { motion, useInView, type Variants } from 'framer-motion'
 import { Link } from 'react-router-dom'
 import {
-  TrendingUp, Eye, Zap, Globe, Shield, Clock, CheckCircle,
-  BarChart3, Rocket, Search, Target, ArrowRight, ExternalLink, Music,
+  TrendingUp, Eye, Globe, Shield, Clock, CheckCircle,
+  BarChart3, Rocket, Search, Target, ArrowRight,
 } from 'lucide-react'
 
-function YoutubeIcon() {
-  return (
-    <svg viewBox="0 0 24 24" fill="currentColor" className="w-5 h-5">
-      <path d="M22.54 6.42a2.78 2.78 0 0 0-1.95-1.96C18.88 4 12 4 12 4s-6.88 0-8.59.46A2.78 2.78 0 0 0 1.46 6.42 29 29 0 0 0 1 12a29 29 0 0 0 .46 5.58 2.78 2.78 0 0 0 1.95 1.96C5.12 20 12 20 12 20s6.88 0 8.59-.46a2.78 2.78 0 0 0 1.96-1.96A29 29 0 0 0 23 12a29 29 0 0 0-.46-5.58zM9.75 15.02V8.98L15.5 12l-5.75 3.02z" />
-    </svg>
-  )
-}
-function FacebookIcon() {
-  return (
-    <svg viewBox="0 0 24 24" fill="currentColor" className="w-5 h-5">
-      <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z" />
-    </svg>
-  )
-}
-function InstagramIcon() {
-  return (
-    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth={2} className="w-5 h-5">
-      <rect x="2" y="2" width="20" height="20" rx="5" ry="5" />
-      <circle cx="12" cy="12" r="4" />
-      <circle cx="17.5" cy="6.5" r="0.5" fill="currentColor" strokeWidth={0} />
-    </svg>
-  )
-}
 import AnimatedCounter from '../../components/AnimatedCounter'
 
 /* ─── Shared motion helpers ─────────────────────────────────────── */
@@ -526,15 +503,6 @@ function CtaSection() {
                 Join thousands of creators and businesses that trust Glow Apex to power their growth.
               </p>
               <div className="flex flex-col sm:flex-row items-center justify-center gap-3">
-                {/* <a
-                  href="https://buyrealviews.com"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="inline-flex items-center gap-2 px-7 py-4 bg-emerald-500 hover:bg-emerald-400 text-black font-bold rounded-xl transition-all duration-200 hover:shadow-2xl hover:shadow-emerald-500/30 hover:-translate-y-0.5"
-                >
-                  Visit BuyRealViews
-                  <ExternalLink className="w-4 h-4" />
-                </a> */}
                 <Link
                   to="/contact"
                   className="inline-flex items-center gap-2 px-7 py-4 bg-white/[0.06] hover:bg-white/[0.1] border border-white/[0.09] text-white font-bold rounded-xl transition-all duration-200 hover:-translate-y-0.5"
