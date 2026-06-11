@@ -422,6 +422,14 @@ function TrustSection() {
     { value: 500, suffix: '+', label: 'Campaigns Delivered' },
     { value: 50, suffix: '+', label: 'Countries Served' },
   ]
+  const trustGroups = [
+    'Founders',
+    'Agencies',
+    'Startups',
+    'D2C Brands',
+    'SaaS Teams',
+    'Global Firms',
+  ]
 
   return (
     <section className="py-24 md:py-32 relative">
@@ -436,12 +444,13 @@ function TrustSection() {
         {/* Logo wall */}
         <SectionReveal className="mb-16">
           <motion.div variants={fadeUp} className="flex flex-wrap items-center justify-center gap-4">
-            {Array.from({ length: 6 }).map((_, i) => (
+            {trustGroups.map((group) => (
               <div
-                key={i}
-                className="h-10 w-28 rounded-lg bg-white/[0.03] border border-white/[0.06] animate-pulse"
-                style={{ animationDelay: `${i * 0.15}s` }}
-              />
+                key={group}
+                className="flex h-12 min-w-32 items-center justify-center rounded-lg border border-white/[0.08] bg-white/[0.035] px-5 text-sm font-semibold text-zinc-300 shadow-sm shadow-black/20 transition-colors hover:border-emerald-500/25 hover:bg-emerald-500/[0.06] hover:text-white"
+              >
+                {group}
+              </div>
             ))}
           </motion.div>
         </SectionReveal>
